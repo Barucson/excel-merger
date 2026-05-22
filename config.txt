@@ -1,0 +1,2 @@
+# Pasta a varrer
+PATH=.\dados

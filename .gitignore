@@ -1,0 +1,20 @@
+# Arquivos Excel gerados
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+
+# Temporários do Excel
+~$*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
